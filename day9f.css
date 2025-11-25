@@ -1,0 +1,48 @@
+
+
+
+
+
+
+
+
+.box{
+    width: 400px;
+    height: 200px;
+    background-color: blue;
+    color: aliceblue;
+    font-size: 2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    
+    
+  
+   
+}
+
+.parent{
+    display:flex;
+    justify-content:center;
+    gap: 20px;
+   flex-wrap: wrap;
+   align-items: start;
+   align-content: space-around;
+
+
+
+    
+   margin: 100px 2px  100px 3px;
+    flex-wrap:wrap;
+    text-align: center;
+    align-items: center;
+    /* column-gap: 70px; */
+
+    height: 100vh;
+   
+
+   
+    
+  }
+

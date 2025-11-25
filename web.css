@@ -1,0 +1,95 @@
+.head{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 20px;
+    margin-right: 90px;
+ 
+    
+}
+.head ul{
+    display: flex;
+    gap: 60px;
+    list-style: none;
+    font-size: 18px;
+}
+.hero{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(250, 113, 9);
+    height: 550px;
+    color: aliceblue;
+    margin-top: 20px;
+   
+}
+
+.hero{
+   display: flex;
+}
+
+#righ{
+    margin-left:200px;
+    margin-top: 40px;
+}
+#righ img{
+    border-radius: 20px;
+    width: 500px;
+}
+#righ h4 {
+    font-size: 20px;
+
+}
+
+#left{
+    margin-top: 60px;
+    margin-left: 160px;
+    
+    width: 500px;
+}
+#left h1{
+    font-size: 60px;
+}
+#left a {
+    color: aliceblue;
+    font-size: 30px;
+}
+
+
+.contaner{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 40px;
+   
+    margin-left: 79px;
+    margin-right: 70px;
+    display: flex;
+    justify-content:space-around;
+     flex-wrap:wrap;
+    
+
+}
+
+.bo{
+    
+    width: 400px;
+
+
+}
+
+
+
+
+.box h1 {
+    font-size: 40px;
+   
+
+
+}
+
+i{
+    color: blue;
+    
+}
+
+
+
+
+
